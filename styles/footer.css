@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #ffff;
+  color: white;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  background: #fff;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.testimonial h2 {
+  color: black;
+  margin-bottom: 40px;
+}
+
+.testimonial-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.arrow {
+  font-size: 40px;
+  color: #999;
+  cursor: pointer;
+}
+
+.testimonial-content img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.testimonial-content h4 {
+  margin-top: 10px;
+}
+
+.testimonial-content small {
+  color: #888;
+}
+
+.stars {
+  color: gold;
+  margin: 10px 0;
+}
+
+.testimonial-content p {
+  font-size: 24px;
+  color: #888;
+  line-height: 1.4;
+  margin-top: 20px;
+}
+
+.testimonial-h2{
+    color: black;
+}
+
+/* FOOTER */
+.footer {
+  background: #b8923b;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 15px 0;
+  color: white;
+}
+
+.socials span {
+  display: inline-block;
+  margin-right: 10px;
+  background: #fff;
+  color: #c9a14a;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.footer-links h4,
+.footer-subscribe h4 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-links ul {
+  list-style: none;
+  
+}
+
+.h3-soleva{
+    color: #fff;
+}
+.footer-links ul li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+.footer-subscribe p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.footer-subscribe input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.footer-subscribe button {
+  width: 100%;
+  padding: 10px;
+  background: #c9a14a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.footer-subscribe button:hover{
+    background-color: #b8923b;
+}
+

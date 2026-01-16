@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+}
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px; 
+  background: #ffffff;
+  border-bottom: 1px solid #d9d9d9e7;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+.nav-bar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+
+
+.sneakers {
+  width: 100px;
+  margin-left: 80px;
+  background: #ffffff;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #858282;
+  font-size: 16px;
+  transition: color 0.3s ease; 
+}
+
+.cart-cart{
+  display: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.cart {
+  margin-right: 40px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.btn {
+  background: #c9a14a;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 90px;
+  transition: background 0.3s ease;
+}
+.btn:hover {
+  background-color: #b8923b;
+}
+.home:hover,
+.products:hover,
+.delivery:hover,
+.contact:hover {
+  color: #b8923b;
+}
+
+
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 350px;
+  text-align: center;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+}
+
+.modal-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.modal-content li {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.modal-content button {
+  margin: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  opacity: 0.8;
+}
+
+#cart-total {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.cart-item-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.cart-item-details p {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+/* CART MODAL BASE */
+#cart-modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#cart-modal.show {
+  display: flex;
+}
+
+/* CART CONTENT */
+#cart-modal .modal-content {
+  background: #fff;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;   /* scroll if too many items */
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* CART ITEMS */
+#cart-items li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+#cart-items img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+#cart-items div {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+}
+
+/* INPUTS */
+#cart-items select,
+#cart-items input[type="number"] {
+  margin: 5px 0;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.remove-btn:hover {
+  background: #c0392b;
+}
+
+/* CART TOTAL + PAYMENT */
+#cart-total {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.payment-box {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+
+
+.payment-box {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment-box label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.payment-box input[type="radio"] {
+  accent-color: #c9a14a; /* gold highlight for the radio circle */
+  transform: scale(1.2); /* make the circle a bit larger */
+}
+
+.payment-box label:hover {
+  background: #f9f9f9;
+  border-color: #c9a14a;
+}
+
+.payment-box input[type="radio"]:checked + span {
+  font-weight: bold;
+  color: #c9a14a;
+}
+
+/* Hide payment options in footer only */
+.footer .payment-box {
+  display: none;
+}
+

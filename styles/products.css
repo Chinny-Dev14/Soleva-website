@@ -1,0 +1,148 @@
+/* Product Section */
+.products {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  opacity: 1;          /* always visible */
+  visibility: visible; /* always visible */
+  color: #b8923b;         /* black text for readability */
+}
+
+/* Product Grid Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 25px;
+  border-radius: 12px;
+  margin-top: 50px;
+}
+
+/* Product Card */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Product Image */
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Product Text */
+.product-card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #333;   /* always visible */
+}
+
+.price {
+  font-weight: bold;
+  color: #333;   /* always visible */
+}
+
+.price span {
+  font-size: 13px;
+  color: #777;
+  font-weight: normal;
+}
+
+/* Hover Highlight */
+.product-card:hover h3,
+.product-card:hover .price {
+  color: #c9a14a;   /* gold highlight */
+  transition: color 0.3s ease;
+}
+
+/* Options (size/qty) */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+.options label {
+  font-size: 13px;
+  max-width: 65%;
+  color: #333;   /* visible by default */
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.qty button {
+  width: 26px;
+  height: 26px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.qty button:hover {
+  background: #f3f3f3;
+}
+
+/* Add to Cart Button */
+.cart-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #c9a14a, #b8923b);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.cart-btn:hover {
+  opacity: 0.9;
+}
+
+
+.categories {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.categories li {
+  padding: 10px 0;
+  cursor: pointer;
+  white-space: nowrap;
+  color: #333 !important;   /* always visible */
+  transition: color 0.3s ease;
+}
+
+.categories li:hover {
+  color: #c9a14a;
+  font-weight: bold;
+}

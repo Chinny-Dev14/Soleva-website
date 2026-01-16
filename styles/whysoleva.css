@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: white;
+}
+
+/* Section */
+.Why-Soleva {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.Why-Soleva h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* Layout */
+.content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Image */
+.image-box {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.9);
+  padding-top: 10px;
+  border-radius: 10px; /* ✅ fixed typo */
+}
+
+.image-box img {
+  width: 80%;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* ✅ subtle depth */
+}
+
+/* Text */
+.text-box {
+  flex: 1;
+}
+
+.text-box p {
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+/* Button */
+.bottn {
+  background: #c9a14a;
+  color: #fff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s ease;
+}
+
+.bottn:hover {
+  background: #b8923b; /* ✅ corrected hover selector */
+}
+
